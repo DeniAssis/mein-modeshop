@@ -71,7 +71,7 @@ Hinweis zur Sell-Through-Rate: Sie ist nur sinnvoll **pro Kollektion oder Artike
 4. **Sortiment:** Sell-Through pro Kollektion, Retourenquote pro Kategorie, Sale-Anteil. Frage: Welche Kollektion muss reduziert werden?
 
    |---|---|
-| ![Überblick](bilder/1-ueberblick.png) | ![Saisonalität](bilder/2-Saisonalitaet und Wetter.png) |
+| !(bilder/1-ueberblick.png) | !(bilder/2-Saisonalitaet und Wetter.png) |
 
 ## Übung in Fabric (Medaillon-Architektur)
 
