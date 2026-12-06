@@ -5,11 +5,11 @@ Zeitraum: 01.01.2025 bis 30.11.2026. Erzeugt mit `modeshop_daten_generieren.py` 
 
 ## Was in den Daten steckt
 
-- **Saisonalität:** Herbst/Winter-Artikel verkaufen sich bei Kälte, Frühjahr/Sommer-Artikel bei Wärme (Spalte `Temp_Mittel_C` in `fakt_wetter`). Das ist dein „Thermometer".
+- **Saisonalität:** Herbst/Winter-Artikel verkaufen sich bei Kälte, Frühjahr/Sommer-Artikel bei Wärme (Spalte `Temp_Mittel_C` in `fakt_wetter`). Die Temperatur dient als Einflussfaktor für die Saisonalität.
 - Kollektionen mit Launch, Sale-Start und Auslauf (HW24, FS25, HW25, FS26, HW26, Basics).
 - Aktionen: Black-Friday-Woche, Weihnachtsgeschäft, Winter-Sale, Sommer-Sale.
 - Funnel pro Tag und Kanal: Sessions → Produktansichten → Warenkörbe → Checkouts → Bestellungen.
-- Kanäle wie in der FALKE-Anzeige: Organische Suche, Direkt, Newsletter, Google Ads, Meta Ads, Criteo.
+- Typische Kanäle eines Online-Shops: Organische Suche, Direkt, Newsletter, Google Ads, Meta Ads, Criteo.
 - Retouren, Neu- und Bestandskunden, Rabatte, Gutscheine.
 
 ## Die Tabellen (Star-Schema)
