@@ -70,8 +70,11 @@ Hinweis zur Sell-Through-Rate: Sie ist nur sinnvoll **pro Kollektion oder Artike
 3. **Funnel und Marketing:** Funnel nach Kanal, Conversion Rate, Werbekosten, Cost-Revenue-Ratio. Frage: Welcher Kanal lohnt sich am meisten?
 4. **Sortiment:** Sell-Through pro Kollektion, Retourenquote pro Kategorie, Sale-Anteil. Frage: Welche Kollektion muss reduziert werden?
 
-   |---|---|
-| !(bilder/1-ueberblick.png) | !(bilder/2-Saisonalitaet und Wetter.png) |
+## Screenshots
+
+| Überblick | 
+|---|
+| ![Überblick](bilder/1-Ueberblick.png) |
 
 ## Übung in Fabric (Medaillon-Architektur)
 
