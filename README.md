@@ -72,9 +72,16 @@ Hinweis zur Sell-Through-Rate: Sie ist nur sinnvoll **pro Kollektion oder Artike
 
 ## Screenshots
 
-| Überblick | 
-|---|
-| ![Überblick](bilder/1-Ueberblick.png) |
+<table>
+  <tr>
+    <td><img src="bilder/1-Ueberblick.png"></td>
+    <td><img src="bilder/2-Saisonalitaet-und-Wetter.png"></td>
+  </tr>
+  <tr>
+    <td><img src="bilder/3-Funnel-und-Marketing.png"></td>
+    <td><img src="bilder/4-Sortiment-und-Retouren.png"></td>
+  </tr>
+</table>
 
 ## Übung in Fabric (Medaillon-Architektur)
 
