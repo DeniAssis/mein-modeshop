@@ -99,4 +99,4 @@ Wenn du in Power BI Desktop arbeitest, kannst du die CSVs direkt importieren und
 
 Sag nicht, dass es echte Kundendaten sind. Es ist eine Übung, und das reicht, um zu zeigen, dass du dich mit den Kennzahlen beschäftigt hast.
 # mein-modeshop
-Standortanalyse für Mode Abteilung
+Standortanalyse für Mode Abteilung in Power BI und Fabric
