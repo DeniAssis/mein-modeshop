@@ -1,0 +1,7 @@
+KanalID,Kanal,Kanaltyp,Datenquelle
+1,Organische Suche,Organisch,Google Analytics 4
+2,Direkt,Organisch,Google Analytics 4
+3,Newsletter,CRM,CRM (Dynamics 365)
+4,Google Ads,Bezahlt,Google Ads
+5,Meta Ads,Bezahlt,Meta Ads
+6,Criteo Retargeting,Bezahlt,Criteo
