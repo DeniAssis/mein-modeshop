@@ -93,10 +93,5 @@ Hinweis zur Sell-Through-Rate: Sie ist nur sinnvoll **pro Kollektion oder Artike
 
 Wenn du in Power BI Desktop arbeitest, kannst du die CSVs direkt importieren und Schritt 1 bis 3 in Power Query ausführen.
 
-## Was du im Gespräch sagen darfst
-
-„Ich habe mir zur Übung einen Beispieldatensatz für einen Mode-Webshop mit erfundenen Daten erzeugt und daraus ein Dashboard zu Saisonalität, Funnel und Sell-Through gebaut."
-
-Sag nicht, dass es echte Kundendaten sind. Es ist eine Übung, und das reicht, um zu zeigen, dass du dich mit den Kennzahlen beschäftigt hast.
 # mein-modeshop
 Standortanalyse für Mode Abteilung in Power BI und Fabric
